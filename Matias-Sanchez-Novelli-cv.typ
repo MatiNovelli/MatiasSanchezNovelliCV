@@ -26,13 +26,13 @@
 )
 
 // Las palabras con guion (end-to-end, full-time, x86-64) nunca se cortan entre
-// lineas: con lang "es" Typst repite el guion al inicio de la linea siguiente
+// líneas: con lang "es" Typst repite el guion al inicio de la linea siguiente
 // y el ATS extrae "end-to--end".
 #show regex("\w+(?:-\w+)+"): box
 
 #set par(leading: 0.48em, spacing: 0.6em)
 
-// Listas compactas: la separacion por defecto entre bullets desperdicia media pagina
+// Listas compactas: la separación por defecto entre bullets desperdicia media página
 #set list(spacing: 0.6em, indent: 5pt, body-indent: 4pt)
 
 // Estilo global de links
@@ -101,11 +101,11 @@
 
 // --- Inicio del Documento ---
 
-// Encabezado + Contacto (una sola linea de texto: sin grid ni box, mas seguro para ATS)
+// Encabezado + Contacto (una sola línea de texto: sin grid ni box, más seguro para ATS)
 #align(center)[
   #text(size: 19pt, weight: "bold", tracking: 0.8pt, fill: accent-color)[MATIAS SANCHEZ NOVELLI]
   #v(3pt)
-  #text(size: 9pt, fill: medium-text)[Estudiante de Ingeniería Informática · Desarrollador de Software · Villa Ballester, Buenos Aires, Argentina]
+  #text(size: 9pt, fill: medium-text)[Estudiante de Ingeniería Informática · Desarrollador de Software · Buenos Aires, Argentina]
   #v(2pt)
   #text(size: 8.8pt)[
     +54 9 11 5909 5532 · msancheznovelli\@gmail.com ·
@@ -151,10 +151,10 @@
   "Modo Ruta — Alquileres Temporarios",
   "Buenos Aires",
   [
-    - *Desarrollé y puse en producción un agente de ventas con IA por WhatsApp* (*Python*, *FastAPI*, *API de Claude*, *tool use*) para una empresa de *95 departamentos* con *\~250 consultas diarias* en temporada alta, que cotiza en tiempo real con *Octorate*.
-    - *Construí un panel web para vendedores* (*React 19*, *TypeScript*, *Tailwind CSS*, *TanStack Query*) para tomar y devolver chats al bot, con roles, respuestas rápidas y edición de las instrucciones del bot sin tocar código.
+    - *Desarrollé y puse en producción un agente de ventas con IA por WhatsApp* para una empresa de *95 departamentos* con *\~250 consultas diarias* en temporada alta. Lo construí con *Python* y *FastAPI* sobre la *API de Claude* con *tool use*, y cotiza en tiempo real con *Octorate*.
+    - *Construí un panel web para vendedores* con *React 19*, *TypeScript*, *Tailwind CSS* y *TanStack Query*: permite tomar y devolver chats al bot, e incluye roles, respuestas rápidas y edición de las instrucciones del bot sin tocar código.
     - *Reduje un 48 % el costo por llamada al modelo* con *prompt caching* (81 % de aciertos de caché en producción), tras medir que el 82 % del gasto era entrada sin caché, y recorté los resultados de las herramientas y las llamadas sobrantes.
-    - *Aislé al LLM del cálculo de precios* validando en código cada llamada a herramientas, con LLM intercambiable (*Claude*, *Gemini*, *OpenAI*), webhook con firma *HMAC*, tests en *pytest* y despliegue con *Docker Compose* y *Cloudflare Tunnel*.
+    - *Aislé el LLM del cálculo de precios* validando en código cada llamada a herramientas, con el LLM intercambiable entre *Claude*, *Gemini* y *OpenAI*, tests en *pytest* y despliegue con *Docker Compose* y *Cloudflare Tunnel*.
   ],
 )
 
@@ -189,7 +189,7 @@
   "Java 21, Spring MVC, Spring Security, JPA/Hibernate, PostgreSQL, Flyway, JSP, Maven",
   link("http://pawserver.it.itba.edu.ar/paw-2026b-09/")[pawserver.it.itba.edu.ar/paw-2026b-09],
   [
-    - *Desarrollé en un equipo de 4 un marketplace web desplegado* con arquitectura en capas (*Maven* multimódulo).
+    - *Desarrollé en un equipo de 4 un marketplace web desplegado* con arquitectura en capas sobre un proyecto *Maven* multimódulo.
   ],
 )
 
@@ -199,7 +199,7 @@
   "Next.js, TypeScript, PostgreSQL, Prisma, MercadoPago",
   link("https://github.com/MatiNovelli/GroupBuy")[github.com/MatiNovelli/GroupBuy],
   [
-    - *Lideré el desarrollo en un equipo de 5*: *máquina de estados* de campañas con precios decrecientes por volumen sobre *PostgreSQL* y *Prisma*, y pagos con *MercadoPago Checkout Pro* verificando la firma *HMAC* del webhook.
+    - *Lideré el desarrollo en un equipo de 5*: *máquina de estados* de campañas con precios decrecientes por volumen sobre *PostgreSQL* y *Prisma*, y pagos con *MercadoPago Checkout Pro*.
   ],
 )
 

@@ -26,13 +26,13 @@
 )
 
 // Las palabras con guion (end-to-end, full-time, x86-64) nunca se cortan entre
-// lineas: con lang "es" Typst repite el guion al inicio de la linea siguiente
+// líneas: con lang "es" Typst repite el guion al inicio de la linea siguiente
 // y el ATS extrae "end-to--end".
 #show regex("\w+(?:-\w+)+"): box
 
 #set par(leading: 0.48em, spacing: 0.6em)
 
-// Listas compactas: la separacion por defecto entre bullets desperdicia media pagina
+// Listas compactas: la separación por defecto entre bullets desperdicia media página
 #set list(spacing: 0.6em, indent: 5pt, body-indent: 4pt)
 
 // Estilo global de links
@@ -101,11 +101,11 @@
 
 // --- Inicio del Documento ---
 
-// Encabezado + Contacto (una sola linea de texto: sin grid ni box, mas seguro para ATS)
+// Encabezado + Contacto (una sola línea de texto: sin grid ni box, más seguro para ATS)
 #align(center)[
   #text(size: 19pt, weight: "bold", tracking: 0.8pt, fill: accent-color)[MATIAS SANCHEZ NOVELLI]
   #v(3pt)
-  #text(size: 9pt, fill: medium-text)[Computer Engineering Student · Software Developer · Villa Ballester, Buenos Aires, Argentina]
+  #text(size: 9pt, fill: medium-text)[Computer Engineering Student · Software Developer · Buenos Aires, Argentina]
   #v(2pt)
   #text(size: 8.8pt)[
     +54 9 11 5909 5532 · msancheznovelli\@gmail.com ·
@@ -151,10 +151,10 @@
   "Modo Ruta — Vacation Rentals",
   "Buenos Aires",
   [
-    - *Built and shipped to production an AI sales agent for WhatsApp* (*Python*, *FastAPI*, *Claude API*, *tool use*) for a company with *95 rental units* and *\~250 daily inquiries* in peak season, quoting in real time from the *Octorate* PMS.
-    - *Built a web dashboard for sales staff* (*React 19*, *TypeScript*, *Tailwind CSS*, *TanStack Query*) to take over and return chats to the bot, with roles, quick replies and editing of the bot's instructions without code changes.
+    - *Built and shipped to production an AI sales agent for WhatsApp* for a company with *95 rental units* and *\~250 daily inquiries* in peak season. Developed it with *Python* and *FastAPI* on the *Claude API* using *tool use*, quoting in real time from the *Octorate* PMS.
+    - *Built a web dashboard for sales staff* with *React 19*, *TypeScript*, *Tailwind CSS* and *TanStack Query*: it lets them take over chats and hand them back to the bot, and includes roles, quick replies and editing of the bot's instructions without code changes.
     - *Cut per-call model cost by 48%* with *prompt caching* (81% cache hit rate in production), after measuring that 82% of spend was uncached input, and trimmed tool results and redundant calls.
-    - *Kept the LLM out of price calculation* by validating every tool call in code, with a swappable LLM (*Claude*, *Gemini*, *OpenAI*), *HMAC*-signed webhooks, *pytest* tests and deployment with *Docker Compose* and *Cloudflare Tunnel*.
+    - *Kept the LLM out of price calculation* by validating every tool call in code, with the LLM swappable between *Claude*, *Gemini* and *OpenAI*, *pytest* tests and deployment with *Docker Compose* and *Cloudflare Tunnel*.
   ],
 )
 
@@ -189,7 +189,7 @@
   "Java 21, Spring MVC, Spring Security, JPA/Hibernate, PostgreSQL, Flyway, JSP, Maven",
   link("http://pawserver.it.itba.edu.ar/paw-2026b-09/")[pawserver.it.itba.edu.ar/paw-2026b-09],
   [
-    - *Developed in a team of 4 a deployed web marketplace* with a layered architecture (multi-module *Maven*).
+    - *Developed a deployed web marketplace in a team of 4* with a layered architecture on a multi-module *Maven* project.
   ],
 )
 
@@ -199,7 +199,7 @@
   "Next.js, TypeScript, PostgreSQL, Prisma, MercadoPago",
   link("https://github.com/MatiNovelli/GroupBuy")[github.com/MatiNovelli/GroupBuy],
   [
-    - *Led development in a team of 5*: campaign *state machine* with volume-based decreasing prices on *PostgreSQL* and *Prisma*, and *MercadoPago Checkout Pro* payments verifying the webhook's *HMAC* signature.
+    - *Led development in a team of 5*: campaign *state machine* with volume-based decreasing prices on *PostgreSQL* and *Prisma*, and *MercadoPago Checkout Pro* payments.
   ],
 )
 
